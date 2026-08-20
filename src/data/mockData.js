@@ -17,7 +17,7 @@ export const INITIAL_USERS = [
 export const INITIAL_ORDERS = [
   {
     id: "DH1001",
-    userEmail: "demo@shop.vn",
+    userEmail: "kng@shop.vn",
     date: "2026-08-10",
     status: "Đã giao",
     items: [
@@ -27,7 +27,7 @@ export const INITIAL_ORDERS = [
   },
   {
     id: "DH1002",
-    userEmail: "demo@shop.vn",
+    userEmail: "kng@shop.vn",
     date: "2026-08-16",
     status: "Đang giao",
     items: [{ ...PRODUCTS[2], quantity: 1 }],

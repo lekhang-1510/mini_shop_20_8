@@ -1,4 +1,5 @@
 import { AuthPage } from "../pages/AuthPage";
+import GitHub from "../pages/GitHub";
 import { HomePage } from "../pages/HomePage";
 import { OrderDetailPage } from "../pages/OrderDetailPage";
 import { OrdersPage } from "../pages/OrdersPage";
@@ -26,6 +27,7 @@ export function AppContent({
       />
     ),
     auth: <AuthPage onLogin={handleLogin} onRegister={handleRegister} />,
+    github: <GitHub />,
     shop: (
       <ShopPage
         cartItems={cartItems}

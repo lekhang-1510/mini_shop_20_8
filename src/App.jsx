@@ -2,6 +2,7 @@ import { AppContent } from "./components/AppContent";
 import { NavBar } from "./components/NavBar";
 import { useShopApp } from "./hooks/useShopApp";
 
+
 export default function App() {
   const app = useShopApp();
 

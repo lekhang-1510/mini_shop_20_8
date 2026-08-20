@@ -1,6 +1,6 @@
-import { Home, ShoppingCart, User, Package } from "lucide-react";
+import { Github, Home, ShoppingCart, User, Package } from "lucide-react";
 
-// ================= NAVBAR =================
+// ================= NAVBAR ================= //
 export function NavBar({ page, currentUser, cartItems, onNavigate, onLogout }) {
   const items = [
     ["home", Home, "Trang chủ"],
@@ -10,6 +10,7 @@ export function NavBar({ page, currentUser, cartItems, onNavigate, onLogout }) {
       `Mua hàng${cartItems.length ? ` (${cartItems.reduce((sum, item) => sum + item.quantity, 0)})` : ""}`,
     ],
     ["orders", Package, "Đơn hàng"],
+    ["github", Github, "Github"],
   ];
   return (
     <header className="top-0 z-10 sticky bg-white border-slate-200 border-b">
